@@ -26,7 +26,7 @@ sudo apt install -y \
 
 ### **Bước 3: Cài Docker Engine (Official cách)**
 ```bash
-# 1. Thêm Docker's official GPG key
+# 1. Thêm Docker official GPG key
 sudo install -m 0755 -d /etc/apt/keyrings
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
 sudo chmod a+r /etc/apt/keyrings/docker.gpg
