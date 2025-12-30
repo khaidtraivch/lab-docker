@@ -2713,4 +2713,3 @@ chmod +x ~/test-python-stack.sh
 
 
 
-**Xong Phase 5!** Bạn đã deploy thành công Python stack đầu tiên trên Docker Swarm!
